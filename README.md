@@ -147,13 +147,13 @@ Slicers for Gender, Condition, Outcome, and Readmission let stakeholders filter 
 
 ### Overview Tab
 
-![Hospital Patients Analysis - Overview Dashboard](./images/dashboard_overview.jpg)
+![Hospital Patients Analysis - Overview Dashboard](./images/overview.jpg)
 
 Key metrics at a glance: 984 total patients, $8.23M total cost, $8.37K average cost, 37.66-day average length of stay, cost and readmission breakdowns by condition, gender split, and patient outcomes — with slicers for Gender, Age Group, and Outcome.
 
 ### Analysis Tab
 
-![Hospital Patients Analysis - Analysis Dashboard](./images/dashboard_analysis.jpg)
+![Hospital Patients Analysis - Analysis Dashboard](./images/analysis.jpg)
 
 Deeper breakdown of satisfaction rate by condition, the full procedure mix (15 procedures), length of stay by age group, readmission rate, and satisfaction rate distribution.
 
